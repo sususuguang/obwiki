@@ -1,7 +1,11 @@
 <template>
   <nav>
     <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
+    <router-link to="/about">About</router-link> |
+    <router-link to="/von">Von</router-link> |
+    <router-link to="/showif">ShowIf</router-link> |
+    <router-link to="/bind">Bind</router-link> |
+    <router-link to="/notebook">NoteBook</router-link>
   </nav>
   <router-view/>
 </template>

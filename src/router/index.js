@@ -14,6 +14,26 @@ const routes = [
     // this generates a separate chunk (about.[hash].js) for this route
     // which is lazy-loaded when the route is visited.
     component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
+  },
+  {
+    path: '/von',
+    name: 'von',
+    component: () => import('../views/VonView.vue')
+  },
+  {
+    path: '/showif',
+    name: 'showif',
+    component: () => import('../views/ShowIf.vue')
+  },
+  {
+    path: '/bind',
+    name: 'bind',
+    component: () => import('../views/BindView.vue')
+  },
+  {
+    path: '/notebook',
+    name: 'notebook',
+    component: () => import('../views/NoteBookView.vue')
   }
 ]
 
